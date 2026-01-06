@@ -1,0 +1,13 @@
+#Jupyter Notebook checkpoints
+**/__pycache__/
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual Environment
+.venv/
+
+# VS Code specific files
+.vscode/
+
+# Generated data or temporary files
+streamlit data.csv
